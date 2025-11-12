@@ -1,0 +1,5 @@
+{
+  "name": "AI Story Weaver",
+  "description": "Upload an image and let an AI ghostwrite a compelling opening paragraph for a story set in that world. Then, listen to an expressive AI voice narrate the generated story.",
+  "requestFramePermissions": []
+}
